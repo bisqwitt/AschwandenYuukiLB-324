@@ -16,4 +16,10 @@ Bei jedem Push werden alle Tests mit pytest ausgeführt. Falls ein Test fehlschl
 
 ## Aufgabe 4
 
-Erklären Sie hier, wie Sie das Passwort aus Ihrer lokalen `.env` auf Azure übertragen.
+Um das Passwort auf Azure zu übertragen:
+
+1. App Service in Azure öffnen
+2. Settings -> Enviroment variables
+3. Falls vorhanden, die Variable PASSWORD öffnen oder eine neue Variable PASSWORD erstellen.
+4. Das Passwort als Value eintragen.
+5. Die Änderungen speichern.
