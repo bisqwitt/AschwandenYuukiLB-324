@@ -16,6 +16,8 @@ Bei jedem Push werden alle Tests mit pytest ausgeführt. Falls ein Test fehlschl
 
 ## Aufgabe 4
 
+URL: https://aschwandenyuukilb-324-c6hrarg7ejggchga.spaincentral-01.azurewebsites.net/
+
 Um das Passwort auf Azure zu übertragen:
 
 1. App Service in Azure öffnen
